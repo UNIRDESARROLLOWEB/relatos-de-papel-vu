@@ -15,7 +15,7 @@ it('la primera página cargada es la landing page', () => {
 
     expect(screen.getByText(/Bienvenido a Relatos de Papel/)).toBeInTheDocument();
 });
-it('la primera página cargada es la landing page', () => {
+it('Al cargar la página de catálogo, se muestra el catálogo de libros', () => {
     localStorage.clear();
 
     render(
