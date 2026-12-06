@@ -19,7 +19,7 @@ export default function App() {
     return (
         <AuthProvider>
             <CartProvider>
-                <BrowserRouter>
+
                     <Navbar/>
                     <CartDrawer/>
                     <Routes>
@@ -36,7 +36,7 @@ export default function App() {
                         </Route>
                     </Routes>
                     <Footer/>
-                </BrowserRouter>
+
             </CartProvider>
         </AuthProvider>
     );
