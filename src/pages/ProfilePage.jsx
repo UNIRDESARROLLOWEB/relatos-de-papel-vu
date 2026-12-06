@@ -30,7 +30,7 @@ export default function ProfilePage() {
                     <p className="muted">Aún no has realizado compras en esta sesión.</p>
                 ) : (
                     <div className="orders-list">
-                        {userOrders.map((order) => (
+                        {userOrders.slice(0,5).map((order) => (
                             <article key={order.id} className="order-card">
                                 <div className="order-top">
                                     <strong>{order.id}</strong>
