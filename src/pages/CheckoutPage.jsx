@@ -11,7 +11,7 @@ export default function CheckoutPage() {
         const created = recordOrder({ items, total });
         clearCart();
         alert(`¡Pedido ${created.id} confirmado por S/ ${total.toFixed(2)}!`);
-        navigate("/profile");
+        navigate("/books");
     };
 
     return (
