@@ -24,11 +24,6 @@ export default function BookCard({ book, showYear = false }) {
                     </div>
                 </div>
             </Link>
-            <div className="book-card-footer">
-                <button type="button" className="btn btn-primary btn-sm" onClick={() => addToCart(book)}>
-                    + Carrito
-                </button>
-            </div>
         </article>
     );
 }
