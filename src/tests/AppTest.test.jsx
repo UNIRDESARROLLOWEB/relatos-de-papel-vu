@@ -25,5 +25,5 @@ it('Al cargar la página de catálogo, se muestra el catálogo de libros', () =>
     );
 
 
-    expect(screen.getByText(/Catálogo de libros/)).toBeInTheDocument();
+    expect(screen.getByText(/Catálogo de Libros/)).toBeInTheDocument();
 });
