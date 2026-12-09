@@ -12,7 +12,7 @@ export default function LoginPage() {
     const handleSubmit = (e) => {
         e.preventDefault();
         if (login(email, password)) {
-            navigate("/books");
+            navigate("/profile");
         } else {
             setError("Credenciales incorrectas. Prueba con andre@relatos.com / 123456");
         }
