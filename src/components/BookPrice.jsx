@@ -19,5 +19,4 @@ function BookPrice({book}) {
         </div>
     );
 }
-
 export default BookPrice

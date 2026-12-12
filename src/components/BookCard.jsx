@@ -1,6 +1,6 @@
 import {Link} from "react-router-dom";
 import {useCart} from "../context/CartContext";
-import {BookPrice} from "../context/BookPrice";
+import BookPrice from "./BookPrice.jsx";
 
 export default function BookCard({book, showYear = false}) {
     const {addToCart} = useCart();
