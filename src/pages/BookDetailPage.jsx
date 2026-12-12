@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import { useCart } from "../context/CartContext";
 import { useBooks } from "../hooks/useBooks";
+import BookPrice from "../components/BookPrice.jsx";
 
 export default function BookDetailPage() {
     const { id } = useParams();
@@ -29,10 +30,7 @@ export default function BookDetailPage() {
                 <h2>{book.title}</h2>
                 <p className="muted">Autor: {book.author} · Año: {book.publicationYear}</p>
                 <p className="detail-synopsis">{book.synopsis}</p>
-                <div className="price-row">
-                    <span className="book-price">S/ {finalPrice.toFixed(2)}</span>
-                    {hasDiscount && <span className="old-price">S/ {book.price.toFixed(2)}</span>}
-                </div>
+                <BookPrice book={book} />
                 <div className="hero-actions">
                     <button type="button" className="btn btn-primary" onClick={() => addToCart(book)}>
                         Añadir al carrito
