@@ -146,6 +146,7 @@ relatos-de-papel-vu/
 │   ├── components/         # Componentes reutilizables
 │   │   ├── BookCard.jsx        # Tarjeta de libro (precio, descuento, género)
 │   │   ├── BookList.jsx        # Grid de libros + estado vacío
+│   │   ├── BookPrice.jsx       # Precios, y aplicación de descuentos
 │   │   ├── CartDrawer.jsx      # Panel lateral del carrito
 │   │   ├── Footer.jsx          # Pie con el equipo de desarrollo
 │   │   ├── Loader.jsx          # Indicador de carga

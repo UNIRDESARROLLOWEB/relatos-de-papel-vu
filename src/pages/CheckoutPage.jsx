@@ -9,8 +9,8 @@ export default function CheckoutPage() {
 
     const handleConfirm = () => {
         const created = recordOrder({ items, total });
-        clearCart();
         alert(`¡Pedido ${created.id} confirmado por S/ ${total.toFixed(2)}!`);
+        clearCart();
         navigate("/books");
     };
 
