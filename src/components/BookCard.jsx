@@ -18,7 +18,7 @@ export default function BookCard({book, showYear = false}) {
                     <span className="badge">{book.genre}</span>
                     <h3>{book.title}</h3>
                     <p className="muted">{book.author}</p>
-                    {showYear && <p className="muted">Año: {book.publicationYear}</p>}
+                    {showYear && <p className="muted">Anio: {book.publicationYear}</p>}
 
                     <BookPrice book={book}/>
                 </div>
