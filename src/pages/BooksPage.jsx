@@ -18,7 +18,7 @@ export default function BooksPage() {
 
     return (
         <main className="catalog-container">
-            <h2>Catálogo de Libros</h2>
+            <h2>Catálogo de todos los Libros</h2>
             <SearchBar
                 value={search}
                 onChange={setSearch}
